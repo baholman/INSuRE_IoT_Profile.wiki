@@ -1,0 +1,18 @@
+_This is for people running this the first time. If you are running this after your first time, some steps may be ignored_
+# File Set Up
+* Copy the "example_experiments" file into path called "experiments"
+* Keep the same structure as the example_experiments folder
+* Separate pcap or json files into training and eval data sets (typically, 80% training and 20% eval)
+* Keep the json folders only if you have json files for the program
+* Delete the json folders before running, if pcap files are not yet parsed.
+
+# Running DeviceDetector
+## Collecting packet data
+* Run "python3 DeviceDetectory.py <experiment dir>"
+* This ensures you have the appropriate json files
+* The program will then prompt for input
+## Running KNN
+* For KNN to run properly, add an attribute in the json file called "label".
+* Put this attribute below "identifiers", and above "packets".
+* Set this attribute equal to the device type (camera, amazon echo, etc.)
+* Go back to the program and press 'Enter' to continue running KNN
