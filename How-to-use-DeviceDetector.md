@@ -11,6 +11,11 @@ _This is for people running this the first time. If you are running this after y
 * Run "python3 DeviceDetectory.py <experiment dir>"
 * This ensures you have the appropriate json files
 * The program will then prompt for input
+
+## Moving files for processing
+* Move all the JSON files you want to use to the training_json and eval_json files
+* Modify the features of time flow analysis or the contents feature file
+
 ## Running KNN
 * For KNN to run properly, add an attribute in the json file called "label".
 * Put this attribute below "identifiers", and above "packets".
