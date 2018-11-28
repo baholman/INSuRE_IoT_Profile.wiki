@@ -21,10 +21,12 @@ _This is for people running this the first time. If you are running this after y
 * Put this attribute below "identifiers", and above "packets".
 * Set this attribute equal to the device type (camera, amazon echo, etc.)
 * Go back to the program and press 'Enter' to continue running KNN
+* To install scikit-learn type in "pip3 install -U scikit-learn"
 
 ## Finding K-Value
-* Uncomment code to allow findKValue() to run
-* sudo apt-get install feh
+* Uncomment function call to allow findKValue() to run
+* Type "pip3 install matplotlib"
+* Then, type "sudo apt-get install feh"
 * install X server app such as Xming (https://sourceforge.net/projects/xming/)
 * Rerun the program
 * Change n_neighbors_count in trainAndPredict() to best fit graph
