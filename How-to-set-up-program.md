@@ -5,6 +5,7 @@
 4. Run 'sudo apt-get install libpcap-dev'
 5. Run 'pip3 install pcapy'
 6. Run 'pip3 install -U scikit-learn'
+7. Run 'pip3 install matplotlib'
 
 # How to run the program:
 1. Put all PCAP files in a specific directory
