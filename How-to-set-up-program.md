@@ -6,6 +6,8 @@
 5. Run 'pip3 install pcapy'
 6. Run 'pip3 install -U scikit-learn'
 7. Run 'pip3 install matplotlib'
+8. Run 'sudo apt-get install feh'
+9. install X server app such as Xming (https://sourceforge.net/projects/xming/)
 
 # How to run the program:
 1. Put all PCAP files in a specific directory
