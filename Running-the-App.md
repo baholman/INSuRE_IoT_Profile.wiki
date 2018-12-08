@@ -2,13 +2,13 @@ _This is for people running this the first time. If you are running this after y
 
 ## How to run the program:
 * Follow the [Setup](https://github.com/baholman/INSuRE_IoT_Profile/wiki/Setup) page instructions
-* Run CollectFlows in order to parse PCAP files into JSON flows
+* Run CollectFlows in order to parse PCAP files into flow JSON
 * Run Classify in order to run the machine learning algorithm to classify a device based on the flows
 
 ## Running CollectFlows
 ### Collecting packet data
 * Run "python3 CollectFlows.py \<experiment directory\> \<verbose\>"
-* This separates PCAP files into flows stored in json files
+* This separates PCAP files into flow JSON files
 
 ### Moving files for processing
 * Move the device directory you want to use to the training_json and eval_json files
