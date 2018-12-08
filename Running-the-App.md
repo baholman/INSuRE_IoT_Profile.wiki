@@ -1,17 +1,9 @@
 _This is for people running this the first time. If you are running this after your first time, some steps may be ignored_
 
 ## How to run the program:
-* Put all PCAP files in a specific directory
-* Delete any JSON output directory
+* Follow the file set up
 * Run CollectFlows in order to parse PCAP files into json flows
 * Run Classify to run the machine learning algorithm to classify a device based on the flows
-
-## File Set Up
-* Copy the "example_experiments" file into path called "experiments"
-* Keep the same structure as the example_experiments folder
-* Separate pcap or json files into training and eval data sets (typically, 80% training and 20% eval)
-* Keep the json folders only if you have json files for the program
-* Delete the json folders before running, if pcap files are not yet parsed.
 
 ## Running CollectFlows
 ### Collecting packet data
