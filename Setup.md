@@ -10,12 +10,16 @@ Please keep in mind that this code base requires that you use Python v3 and pip 
 3. Download the scapy library for python
   a. Run the command 'pip3 install scapy'
 4. Download the libpcap-dev library
+
   a. Run 'apt-get install libpcap-dev'
 5. Download the pcap library for python
+
   a. Run 'pip3 install pcapy'
 6. Download the scikit-learn library for python
+
   a. Run 'pip3 install -U scikit-learn'
 7. Download the matplotlib library for python
+
   a. Run 'pip3 install matplotlib'
 
 ## How to run the program:
