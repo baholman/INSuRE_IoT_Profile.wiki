@@ -1,1 +1,0 @@
-This page explains how each section in our program works
