@@ -1,43 +1,39 @@
 Before you can use this application, you need to pull in the correct dependencies and setup the required file structure. The below instructions will walk you through how to complete that process.
 
-There may be some instructions that you can skip if you already have certain steps of this process done.
-
-Please keep in mind that this code base requires that you use Python v3 and pip v3.
+NOTE: There may be some instructions that you can skip if you already have certain steps of this process done. Additionally, we specified the version numbers for the packages we are using. If you have a similar version it may work fine for this program, but to assure compatibility, make sure to download the same version.
 
 ## How to set up the program:
-1. Clone this repository to your local machine
-2. Navigate into the repository directory
-3. Run 'pip3 install scapy' to download the scapy library for python (https://scapy.readthedocs.io/en/latest/)
-4. Run 'apt-get install libpcap-dev' to download the libpcap-dev library (http://www.tcpdump.org/)
-5. Run 'pip3 install pcapy' to download the pcap library for python (https://pypi.org/project/pcapy/)
-6. Run 'pip3 install -U scikit-learn' to download the scikit-learn library for python (https://scikit-learn.org/stable/documentation.html)
-7. Run 'pip3 install matplotlib' to download the matplotlib library for python (https://matplotlib.org/contents.html)
+1. Install Python v3.6.6
+2. Install pip v9.0.1 (for Python 3.6)
+3. Clone this repository to your local machine
+4. Navigate into the repository directory
+5. Run 'pip3 install scapy@2.4.0' to download the scapy library for python (https://scapy.readthedocs.io/en/latest/)
+6. Run 'apt-get install libpcap-dev@1.8.1' to download the libpcap-dev library (http://www.tcpdump.org/)
+7. Run 'pip3 install pcapy@0.11.4' to download the pcap library for python (https://pypi.org/project/pcapy/)
+8. Run 'pip3 install -U scikit-learn@0.20.1' to download the scikit-learn library for python (https://scikit-learn.org/stable/documentation.html)
+9. Run 'pip3 install matplotlib@3.0.2' to download the matplotlib library for python (https://matplotlib.org/contents.html)
 
-## How to run the program:
-1. Put all PCAP files in a specific directory
-2. Make a JSON output directory
-3. Run 'python3 DeviceDetector.py <pcap_input_directory> <json_output_directory>'
+## Optional Dependencies
+There is an option where you can have the graphs created from this program pop up on your screen when the graphs are created. If you want the graphs to pop up on your screen, you need to download the below additional dependencies.
 
-## Optional graph popup:
 1. Run 'sudo apt-get install feh'
 2. install X server app such as Xming (https://sourceforge.net/projects/xming/)
 3. Add display graph flag equal to "True"
 
+## File Set Up
+The program uses a specific file structure to process data. You will need to use the file structure specified if you want your data to be processed by this program. An example of this folder structure is available in the example_experiments directory in the repository directory. The below instructions will guide you through how to replace the dummy files with your files.
 
-/experiments
+1. Locate the example_experiments directory in the repository directory
+2. Copy the "example_experiments" directory and rename it to "experiments"
+3. Navigate inside the experiments directory that you just created
+4. Change the name of the directory called "exp1" to a name that you would like to use for your experiment (the name doesn't matter for the application)
+5. Navigate inside the experiment directory
+6. Navigate inside the "pcaps" directory
+7. Delete all the dummy pcap files in this directory
+8. Put the pcap files that you want to process in this directory
+9. Navigate up one directory to the experiment directory
+10. Create an CSV file in the experiment directory that you created that is called "device_labels.csv"
+11. In the CSV file, create one column called "IP" and one column called "Label"
+12. Add in the IP of every device on your network in the "IP" column and put the associated label in the "Label" column
 
-../exp1/
-
-../../pcaps/ <- Put all your pcap files in this folder
-
-../../content_json/ <- The program will output all the JSON files that contain the packet contents in here
-
-../../time_flow_json/ <- The program will output all the JSON files that contain the time flow information in here
-
-../../training_json/ <- This directory is where you need to move the JSON files you want to use for training
-
-../../eval_json/ <- This directory is where you need to move the JSON files you want to use for training
-
-../../content_features.json <- This file specifies the features for the packet contents
-
-../../time_flow_features.json <- This file specifies the features for the time flow analysis
+NOTE: If you have multiple sets of pcap files that you want to process, you can make as many separate experiment directories in the "experiments" directory as you want. This folder structure was selected so you can process multiple experiments at the same time.
