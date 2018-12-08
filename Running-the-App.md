@@ -7,7 +7,7 @@ _This is for people running this the first time. If you are running this after y
 
 ## Running CollectFlows
 ### Collecting packet data
-* Run "python3 CollectFlows.py \<experiment directory\> <verbose>"
+* Run "python3 CollectFlows.py \<experiment directory\> \<verbose\>"
 * This separates PCAP files into flows stored in json files
 
 ### Moving files for processing
@@ -16,12 +16,12 @@ _This is for people running this the first time. If you are running this after y
 
 ## Running Classify
 ### Running KNN
-* Run "python3 Classify.py <experiment directory> <display graph>"
+* Run "python3 Classify.py \<experiment directory\> \<display graph\>"
 * This will out put the accuracy to a file called "scores.json" in the experiments directory
 * This will out put a report of the True Positive, False Negative, True Negative, and False Positive Rates of each device in a new directory called "device_report" 
 
 ### Finding K-Value
 * Uncomment function call to allow findKValue() to run
-* Run "python3 Classify.py <experiment directory> <display graph>"
+* Run "python3 Classify.py \<experiment directory\> \<display graph\>"
 * Decide if you want the output to display the graph (display graph = True) or just add a file to the experiment directory (display graph = False)
 * Change n_neighbors_count in trainAndPredict() to best fit graph
