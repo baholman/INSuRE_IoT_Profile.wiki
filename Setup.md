@@ -7,11 +7,11 @@ NOTE: There may be some instructions that you can skip if you already have certa
 2. Install pip v9.0.1 (for Python 3.6)
 3. Clone this repository to your local machine
 4. Navigate into the repository directory
-5. Run 'pip3 install scapy@2.4.0' to download the scapy library for python (https://scapy.readthedocs.io/en/latest/)
+5. Run 'pip3 install -Iv scapy==2.4.0' to download the scapy library for python (https://scapy.readthedocs.io/en/latest/)
 6. Run 'apt-get install libpcap-dev@1.8.1' to download the libpcap-dev library (http://www.tcpdump.org/)
-7. Run 'pip3 install pcapy@0.11.4' to download the pcap library for python (https://pypi.org/project/pcapy/)
-8. Run 'pip3 install -U scikit-learn@0.20.1' to download the scikit-learn library for python (https://scikit-learn.org/stable/documentation.html)
-9. Run 'pip3 install matplotlib@3.0.2' to download the matplotlib library for python (https://matplotlib.org/contents.html)
+7. Run 'pip3 install -Iv pcapy==0.11.4' to download the pcap library for python (https://pypi.org/project/pcapy/)
+8. Run 'pip3 install -Iv -U scikit-learn==0.20.1' to download the scikit-learn library for python (https://scikit-learn.org/stable/documentation.html)
+9. Run 'pip3 install -Iv matplotlib==3.0.2' to download the matplotlib library for python (https://matplotlib.org/contents.html)
 
 ## Optional Dependencies
 There is an option where you can have the graphs created from this program pop up on your screen when the graphs are created. If you want the graphs to pop up on your screen, you need to download the below additional dependencies.
