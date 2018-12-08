@@ -12,6 +12,7 @@ _This is for people running this the first time. If you are running this after y
 
 ### Moving files for processing
 * Move the device directory you want to use to the training_json and eval_json files
+* For best results, put 80% of flow JSON into training_json and 20% into eval_json
 * Ensure you have CSV file in your experiment directory
 
 ## Running Classify
