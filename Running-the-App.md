@@ -7,7 +7,7 @@ _This is for people running this the first time. If you are running this after y
 
 ## Running CollectFlows
 ### Collecting packet data
-* Run "python3 CollectFlows.py <experiment directory> <verbose>"
+* Run "python3 CollectFlows.py \<experiment directory\> <verbose>"
 * This separates PCAP files into flows stored in json files
 
 ### Moving files for processing
