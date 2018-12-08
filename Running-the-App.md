@@ -22,7 +22,7 @@ _This is for people running this the first time. If you are running this after y
 * Move the device directory you want to use to the training_json and eval_json files
 * Ensure you have CSV file in your experiment directory
 
-# Running Classify
+## Running Classify
 ### Running KNN
 * Run "python3 Classify.py <experiment directory> <display graph>"
 * This will out put the accuracy to a file called "scores.json" in the experiments directory
