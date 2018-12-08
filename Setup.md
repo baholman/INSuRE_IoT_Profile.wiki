@@ -7,20 +7,11 @@ Please keep in mind that this code base requires that you use Python v3 and pip 
 ## How to set up the program:
 1. Clone this repository to your local machine
 2. Navigate into the repository directory
-3. Download the scapy library for python
-  a. Run the command 'pip3 install scapy'
-4. Download the libpcap-dev library
-
-  a. Run 'apt-get install libpcap-dev'
-5. Download the pcap library for python
-
-  a. Run 'pip3 install pcapy'
-6. Download the scikit-learn library for python
-
-  a. Run 'pip3 install -U scikit-learn'
-7. Download the matplotlib library for python
-
-  a. Run 'pip3 install matplotlib'
+3. Run 'pip3 install scapy' to download the scapy library for python
+4. Run 'apt-get install libpcap-dev' to download the libpcap-dev library
+5. Run 'pip3 install pcapy' to download the pcap library for python
+6. Run 'pip3 install -U scikit-learn' to download the scikit-learn library for python
+7. Run 'pip3 install matplotlib' to download the matplotlib library for python
 
 ## How to run the program:
 1. Put all PCAP files in a specific directory
