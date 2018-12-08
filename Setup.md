@@ -8,7 +8,7 @@ NOTE: There may be some instructions that you can skip if you already have certa
 3. Clone this repository to your local machine
 4. Navigate into the repository directory
 5. Run 'pip3 install -Iv scapy==2.4.0' to download the scapy library for python (https://scapy.readthedocs.io/en/latest/)
-6. Run 'apt-get install libpcap-dev@1.8.1' to download the libpcap-dev library (http://www.tcpdump.org/)
+6. Run 'apt-get install libpcap-dev' to download the version 1.8.1 of the libpcap-dev library (http://www.tcpdump.org/)
 7. Run 'pip3 install -Iv pcapy==0.11.4' to download the pcap library for python (https://pypi.org/project/pcapy/)
 8. Run 'pip3 install -Iv -U scikit-learn==0.20.1' to download the scikit-learn library for python (https://scikit-learn.org/stable/documentation.html)
 9. Run 'pip3 install -Iv matplotlib==3.0.2' to download the matplotlib library for python (https://matplotlib.org/contents.html)
@@ -16,8 +16,8 @@ NOTE: There may be some instructions that you can skip if you already have certa
 ## Optional Dependencies
 There is an option where you can have the graphs created from this program pop up on your screen when the graphs are created. If you want the graphs to pop up on your screen, you need to download the below additional dependencies.
 
-1. Run 'sudo apt-get install feh'
-2. install X server app such as Xming (https://sourceforge.net/projects/xming/)
+1. Run 'sudo apt-get install feh' to download version 2.32.2 of the feh library (https://feh.finalrewind.org/)
+2. Install X server app such as Xming v 6.9.0.31 (https://sourceforge.net/projects/xming/)
 3. Add display graph flag equal to "True"
 
 ## File Set Up
