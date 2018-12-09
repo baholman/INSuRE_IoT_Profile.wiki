@@ -1,5 +1,3 @@
-_This is for people running this the first time. If you are running this after your first time, some steps may be ignored_
-
 ## How to run the program:
 * Follow the [Setup](https://github.com/baholman/INSuRE_IoT_Profile/wiki/Setup) page instructions
 * Run CollectFlows in order to parse PCAP files into flow JSON
